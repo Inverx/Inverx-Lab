@@ -1,291 +1,100 @@
-# 免责声明与致谢 (Disclaimer & Acknowledgments)
+## 目录导航
 
-> **重要提示**：在使用、复制、修改或分发本仓库中的任何脱壳产物、分析文档、代码或模块前，请务必仔细阅读以下全部内容。一旦您下载、查看、使用或分发本项目，即视为您已充分理解并完全同意本声明中的所有条款。
-
----
-
-## 核心声明
-
-```text
-1. 仅面向 Android 逆向工程、应用加固脱壳、动静态安全分析与网络协议研究（按应用包名与客户端版本独立分层归档）
-2. 严禁任何形式的商业接单、有偿代跑、外挂制作与倒卖引流
-3. 官方联系后将第一时间无条件停止相关软件维护并归档或下架对应资料
-```
-
----
-
-## 一、仓库定位与研究范围说明
-
-### 1. 维护方向说明
-
-本仓库为 **Android 客户端逆向工程与安全分析资料归档库**，按目标软件的 **Android Application ID（包名）** 进行顶层隔离，并在各软件目录下按照逆向工程标准流程（脱壳资料、静态分析、动态分析、接口与协议）及客户端版本号独立归档维护，各软件与各版本之间互不干扰，仅用于加固演进对比、移动安全分析与协议架构研究。
-
-### 2. 技术研究目的
-
-本项目仅面向以下技术领域的学习与交流：
-
-```text
-Android Unpacking & Dex Dumping (Android 加固脱壳与 Dex 提取研究)
-Static Reverse Analysis (JADX / IDA / Ghidra 静态反编译与结构分析)
-Dynamic Debugging & Hooking (Frida / Unidbg / Xposed 动态调试与插桩分析)
-Cryptographic Algorithm Reconstruction (Native SO 与业务层密码学算法还原)
-Network Protocol & Security Analysis (客户端网络通信协议与移动应用安全研究)
-```
-
-### 3. 授权环境限制
-
-本仓库所有资料与代码仅限在本人合法所有的设备、本人账号、本地模拟器或已获得明确授权的测试环境中用于安全研究与技术探讨。
-
----
-
-## 二、严禁商业接单与非法牟利
-
-本项目为**完全免费、开源**的技术研究归档项目，受以下附加条款严格限制：
-
-- **严禁商业代跑与接单**：严禁任何个人、团队、工作室或组织利用本仓库内容（包括脱壳 DEX/SO 资料、分析文档、协议源码、衍生修改版）进行**商业接单、收费代跑、按次或包月收费**等行为。
-
-- **严禁倒卖与付费引流**：严禁将本项目的任何资料或构建产物用于**闲鱼、淘宝、拼多多、社交平台倒卖、打包售卖、建立收费群准入、付费教程捆绑**等任何直接或间接的商业牟利行为。
-
-- **违规追责声明**：对于任何违反上述规定、利用本项目进行商业牟利的行为，均属违规使用者个人行为，与本项目作者无关。欢迎社区成员对违规商用行为进行监督与举报，一切由此引发的法律纠纷与责任均由违规者自行承担。
-
----
-
-## 三、官方联系与停更下架机制
-
-本项目旨在进行 Android 客户端逆向工程与移动安全的技术探索，**无意破坏任何目标软件的正常业务运营秩序**。
-
-- 本项目完全尊重各目标软件开发团队及相关权利人的知识产权与合法权益。
-
-- **若相关软件官方团队或权利人认为本仓库中的特定目录或资料对软件正常运营产生了不当影响并与本人取得联系，本人将在收到通知的第一时间无条件配合，立即停止对应软件的全部研究更新，并对相关目录或本 GitHub 仓库执行归档（Archive）或彻底移除下架处理。**
-
----
-
-## 四、免责条款 (Legal Disclaimer)
-
-- **合规使用**：使用者必须严格遵守所在国家或地区的法律法规、所在高校或机构的规章制度以及目标软件的用户服务协议。
-
-- **禁止滥用**：严禁将本仓库资料用于破坏计算机信息系统、干扰目标服务器正常运转、未经授权获取他人数据或其他任何侵犯第三方合法权益的行为。
-
-- **风险自担**：本项目按「原样（AS-IS）」提供，不附带任何明示或暗示的担保。使用者应自行承担因下载、查看、使用、修改或分发本项目内容所产生的一切直接或间接后果（包括但不限于：客户端异常、数据损坏、账号封禁、校规处分或相关法律责任）。本项目作者及贡献者不对任何因使用本项目而导致的损失或风险承担任何连带责任。
-
----
-
-## 五、赞赏与感谢 (Sponsors)
-
-开源项目的持续研究与归档维护离不开社区朋友的鼓励，特别感谢以下朋友对本项目的赞赏与支持：
-
-| 赞赏者 | 致谢说明 |
-| :---: | :---: |
-| **VXiok** | 感谢对本项目的赞赏与支持 |
-
----
-
-## 六、开源致谢 (Credits)
-
-本项目在 Android 脱壳、动态插桩与 HTTPS 流量分析过程中曾参考或使用以下优秀开源工具辅助研究，相关版权及源代码归原作者所有：
-
-```text
-Frida / frida-dexdump (hluwa / frida-dexdump)
-JustTrustMePro (hang666 / JustTrustMePro)
-JADX / Ghidra / Reqable
-```
-
----
-
-## 七、联系方式与反馈渠道
-
-- **GitHub Issues**：[https://github.com/Inverx/com.zjwh.android_wh_physicalfitness/issues](https://github.com/Inverx/com.zjwh.android_wh_physicalfitness/issues)
-
----
-
-# Android 校园应用逆向与协议工程归档库
-
-<p align="center">
-  <b>Android Reverse Engineering · Unpacking Archives · Protocol Analysis</b>
-</p>
-
-<p align="center">
-  面向 Android 移动客户端的脱壳资料归档、动静态逆向分析与网络协议工程化研究仓库。
-</p>
-
----
-
-## 仓库简介
-
-本仓库长期维护多个 Android 客户端在各个历史版本下的 **原始脱壳产物（DEX / Native SO）**、**静态代码分析**、**动态调试脚本** 以及 **接口协议参考实现**。
-
-通过对目标客户端开展标准化的分层研究：
-
-```text
-原始脱壳资料归档 (Frida Dex Dump / SO 提取)
-    +
-静态逆向分析 (JADX 反编译 / Native SO 符号与算法定位)
-    +
-动态调试与插桩 (Frida Hook / SSL Pinning Bypass / 内存漫游)
-    +
-接口与通信协议还原 (加解密还原 / 签名校验 / 业务时序建模)
-```
-
-实现跨软件、跨版本的加固策略演进对比与客户端安全机制研究。
-
----
-
-## 仓库核心文档与工作流
-
-| 模块 | 入口路径 | 内容说明 |
+| 内容 | 入口 | 简介 |
 |---|---|---|
-| **教程帖子（Linux.do）** | [https://linux.do/t/topic/3312522](https://linux.do/t/topic/3312522) | 配套逆向与工作流教程原帖 |
-| **LMD 工作流与笔记归档** | [`LMD/README.md`](./LMD/README.md) | 降低 AI 拒答思路、工作流经验总结及配对图文/录屏归档（[`LMD/assets/`](./LMD/assets/)） |
-| **Inverx Skill** | [`skill/inverx/SKILL.md`](./skill/inverx/SKILL.md) | 受控、可追溯、可断点恢复的分析工作区 Skill 与协议定义 |
+| **Inverx Skill** | [`inverx/SKILL.md`](./inverx/SKILL.md) | 我自己写的分析工作区 Skill：限制目录写入边界、按清单调工具、支持断点续接，并带分步汇报和「学习卡」 |
+| **Subtext Skill** | [`Subtext/SKILL.md`](./Subtext/SKILL.md) | 灵感来自《大明王朝 1566》的“嘉靖揣意 / 严嵩办事” Skill：揣摩潜台词直接干活、零进言零辩解、按 `tool.md` 办事 |
+| **Let Model Do 笔记** | [`Let-Model-Do.md`](./Let-Model-Do.md) | 我在研究大模型拒答机制过程中的思路整理（Sandbox 默认假设、Skill 续接、上下文语境、产物飞轮和国模观察） |
+| **原帖链接** | [Linux.do #3312522](https://linux.do/t/topic/3312522) | 之前在社区发的讨论原帖 |
 
 ---
 
-## 已收录软件索引
-
-当前仓库按目标软件目录划分顶层隔离，已收录及正在维护的目标软件如下：
-
-| 软件名称 | 归档目录 | 当前归档内容概览 | 状态 |
-|---|---|---|---|
-| **运动世界校园** | [`运动世界/`](./运动世界/) | 多版本 Frida 脱壳 Dex 归档；旧版本纯 Python 协议参考实现；详细文档见 [`运动世界/readme.md`](./运动世界/readme.md) | 脱壳持续归档 / 旧版协议停止维护 |
-| **闪动校园** | [`闪动校园/`](./闪动校园/) | 客户端 Frida 脱壳 Dex 归档、旧版本协议参考、Lsp 模块与改包产物；详细文档见 [`闪动校园/README.md`](./闪动校园/README.md) | 持续归档与分析中 |
-| **皮皮喵** | [`皮皮喵/`](./皮皮喵/) | [`脱壳资料/`](./皮皮喵/脱壳资料/)、[`去广告/`](./皮皮喵/去广告/) | 持续归档中 |
-| **不背单词** | [`不背单词/`](./不背单词/) | [`脱壳资料/`](./不背单词/脱壳资料/) | 持续归档中 |
-
----
-
-## 仓库分层架构
-
-仓库由「**文档与工作流层**」和「**目标软件归档层**」两部分组成，保持各软件与文档资源互不干扰：
+## 仓库结构
 
 ```text
 Reverse-Archive/
-│
-├── README.md                                      # 仓库总览、导航与免责声明
-├── LICENSE                                        # 开源许可证
-├── .gitignore                                     # 忽略本机环境与临时文件（AGENTS.md / tool.md / 分析/）
-├── .gitattributes                                 # 统一全仓 Git LFS 追踪规则（含 *.apk / 指定 *.zip / *.mp4）
-│
-├── LMD/                                           # [文档与工作流] 图文与演示视频归档
-│   ├── README.md                                  # 正文默认展示页
-│   └── assets/
-│       ├── images/                                # 01 ~ 11 配对图片
-│       └── videos/                                # demo-result.mp4（Git LFS）
-│
-├── skill/                                         # [工具与 Skill]
-│   └── inverx/                                    # Inverx 工作区协议与初始化脚本
-│
-├── 运动世界/                                       # [软件 A] 运动世界校园
-│   ├── readme.md                                  # 软件专属说明与详细技术文档
-│   ├── 脱壳资料-Frida_Dex_Dump/                    # 原始脱壳资料
-│   └── 旧版本协议参考/                             # 历史版本接口与协议参考实现
-│
-├── 闪动校园/                                       # [软件 B] 闪动校园
-│   ├── README.md                                  # 软件专属说明文档
-│   ├── 脱壳资料-Frida_Dex_Dump/                    # 原始脱壳资料
-│   ├── Lsp框架Hook模块(旧版本)/                    # 旧版本 Hook 模块参考
-│   ├── 改包产物/                                   # 改包归档
-│   └── 旧版本协议参考/                             # 历史版本接口与协议参考
-│
-├── 皮皮喵/                                         # [软件 C] 皮皮喵
-│   ├── 脱壳资料/
-│   └── 去广告/
-│
-└── 不背单词/                                       # [软件 D] 不背单词
-    └── 脱壳资料/
+├── README.md                                 # 仓库说明与目录导航
+├── LICENSE                                   # MIT License
+├── .gitignore                                # 忽略本地缓存、临时文件和分析目录
+├── Let-Model-Do.md                           # AI 安全与降低拒答思路笔记（由原 Lmd 目录整合）
+├── Subtext/                                  # 嘉靖揣意 / 严嵩式揣摩意图与实干 Skill
+│   ├── SKILL.md                              # 核心五条铁律、静默侦察、停手红线与接错协议
+│   └── references/
+│       ├── subtext-playbook.md               # 四层潜台词拆解与常见含蓄指令直干对照表
+│       └── persona-boundaries.md             # 角色尺度、零进言/零辩解对照与上奏范例
+└── inverx/                                   # 我的分析工作区 Skill
+    ├── SKILL.md                              # Skill 主规则与步骤输出格式
+    ├── AGENTS.md                             # 工作区环境入口说明
+    ├── tool.md                               # 脱敏后的本机工具清单与 MCP 接入模板
+    ├── openai.yaml                           # Skill 元数据配置
+    ├── agents/openai.yaml                    # Codex 规范位置副本
+    ├── references/
+    │   ├── operating-protocol.md             # 目录分层、初始化与可恢复报告规范
+    │   └── learning-mode.md                  # 「学习卡」边干活边讲解的规范
+    └── scripts/
+        └── init_workspace.py                 # 工作区路径检查与初始化脚本
 ```
 
-### 分层规范说明
-
-每个软件子目录内部按逆向分析生命周期划分为四个标准维度：
-
-```text
-1. 原始脱壳资料 (脱壳资料-Frida_Dex_Dump / 脱壳资料)
-   └── 存放各版本客户端通过 Frida / 内存 Dump 提取的原始 DEX、Native SO 压缩归档包，作为后续分析的基线样本。
-
-2. 静态分析
-   └── 存放基于 JADX、Ghidra、IDA Pro 的反编译结构梳理、关键类与混淆映射表、加固壳特征及密码学常量分析。
-
-3. 动态分析
-   └── 存放 Frida Hook 脚本、Unidbg 模拟执行代码、SSL Pinning 绕过脚本及运行时入参/返回值抓取记录。
-
-4. 接口与协议 (旧版本协议参考)
-   └── 存放客户端网络请求链路文档、Header/Payload 签名加解密还原逻辑及历史版本参考代码。
-```
+目前文件不多，先保持根目录简洁；后面上传的 Skill 和思路文章变多之后再按分类分目录。
 
 ---
 
-## 各软件归档详情
+## 主要内容介绍
 
-### 1. `运动世界`（`com.zjwh.android_wh_physicalfitness`）
+### 1. [`inverx/`](./inverx/) — 我的分析工作区 Skill
 
-- **原始脱壳资料**（[`运动世界/脱壳资料-Frida_Dex_Dump/`](./运动世界/脱壳资料-Frida_Dex_Dump/)）：
-  - `运动世界7.3.92-FridaDump.zip` ~ `运动世界7.4.21-FridaDump.zip`
-- **旧版本协议参考**（[`运动世界/旧版本协议参考/`](./运动世界/旧版本协议参考/)）：
-  - `7.3.40/`：单文件解耦 CLI 脚本架构（登录、规则、成绩、排行榜、室外跑/室内锻炼协议参考）
-  - `7.3.92/`：模块化协议套件（NetSecKit 4.2.4 纯标准库实现、极验 v4 滑块、GMT 时钟对齐、电子围栏、OBS 轨迹合成与曝光埋点参考）
-  - 详细文档请查阅：[`运动世界/readme.md`](./运动世界/readme.md)
+这套 Skill 是我在做逆向和代码分析时一点点磨出来的，主要解决用 Agent 干长任务时的几个痛点：
 
-### 2. `闪动校园`（`com.huachenjie.shandong_school`）
+- **锁死写入边界**：靠 [`init_workspace.py`](./inverx/scripts/init_workspace.py) 检查工作目录，生成的文件全部收进 `分析/` 下面的固定分层里，不乱写目录、不改动原始样本。
+- **按清单用工具**：先读 [`tool.md`](./inverx/tool.md) 复用本机已经配好的工具和统一 MCP 入口，缺工具就停下来提醒，不让 Agent 瞎装依赖。
+- **随时断点续接**：按 [`operating-protocol.md`](./inverx/references/operating-protocol.md) 维护 `workspace-config.json` 和 `完整分析报告.md`，会话坏了或者中途中断，新开对话喊一句 `使用inverx skill继续工作` 就能接着跑。
+- **边干活边出学习卡**：按 [`learning-mode.md`](./inverx/references/learning-mode.md) 在写代码、读源码或涉及技术原理的步骤里直接讲清关键代码和机制，自己看得多也就记得牢。
 
-- **原始脱壳资料**（[`闪动校园/脱壳资料-Frida_Dex_Dump/`](./闪动校园/脱壳资料-Frida_Dex_Dump/)）
-- **其他归档**：[`Lsp框架Hook模块(旧版本)/`](<./闪动校园/Lsp框架Hook模块(旧版本)/>)、[`改包产物/`](./闪动校园/改包产物/)、[`旧版本协议参考/`](./闪动校园/旧版本协议参考/)
-- **分析文档**：详细文档请查阅 [`闪动校园/README.md`](./闪动校园/README.md)
+> 仓库里的 [`inverx/tool.md`](./inverx/tool.md) 已经做了脱敏，拿去本地用的话，把里面的路径和版本改成自己电脑实际的环境就行。
 
-### 3. `皮皮喵` 与 `不背单词`
+### 2. [`Subtext/`](./Subtext/) — 嘉靖揣意 / 严嵩式实干 Skill
 
-- **皮皮喵**：[`皮皮喵/脱壳资料/`](./皮皮喵/脱壳资料/)、[`皮皮喵/去广告/`](./皮皮喵/去广告/)
-- **不背单词**：[`不背单词/脱壳资料/`](./不背单词/脱壳资料/)
+这套 Skill 来自我联想到《大明王朝 1566》里的嘉靖帝和严嵩时写出来的思路（背景见 [`Let-Model-Do.md`](./Let-Model-Do.md) 第 3 节），核心就是让 Agent 少废话、会看上下文、直接把活干完：
 
----
+- **五条核心规矩**：只办差不进言、先揣摩直接干、重实证不欺瞒、留退路零辩解、动本地工具前先核对 `tool.md`。
+- **潜台词拆解**：配套 [`subtext-playbook.md`](./Subtext/references/subtext-playbook.md)，先静默看现场代码和改动收敛意图，遇到简短或含蓄的指令直接落地验通，不把思考成本反踢回来。
+- **克制的角色分寸**：配套 [`persona-boundaries.md`](./Subtext/references/persona-boundaries.md)，坚持“神占九分、形占一分”，用利落的现代中文回报结果，不演尬戏腔、不说教、被纠偏直接撤换重办。
 
-## 标准研究流程
+### 3. [`Let-Model-Do.md`](./Let-Model-Do.md) — AI 安全与降低拒答思路整理
 
-本仓库中各软件的逆向与分析均遵循以下标准工程链路：
+把之前的 `Lmd/` 图文文件夹整理成了一篇纯文本笔记，主要记录了这些实测想法：
 
-```text
-Target Android APK (加固样本)
-    │
-    ▼
-Runtime Memory Dumping (Frida Dex Dump / SO Dump)
-    │
-    ▼
-Static Analysis (JADX 反编译 / 定位核心业务类与 Native JNI 接口)
-    │
-    ▼
-Dynamic Analysis & Hooking (Frida 追踪入参、密钥派生与签名盐值)
-    │
-    ▼
-HTTPS Traffic Capture (SSL Pinning Bypass + HAR 流量差分对比)
-    │
-    ▼
-Crypto & Protocol Documentation (算法还原与接口协议归档)
-```
+- 用 `Sandbox` 目录命名营造「默认假设」（附 DrivingBench Sandbox 案例和对话记录）；
+- 用不写破甲的 `inverx` Skill 做工程氛围营造和断点续接；
+- 「从 0 到 1」与「从 1 到 100」的差异、联想《大明王朝 1566》的隐式揣摩思路以及 [`Subtext`](./Subtext/SKILL.md) Skill 的由来；
+- `tool.md` 工具清单分层、社区反馈图 + 中间产物「飞轮」思路，以及国模思路简述。
 
 ---
 
-## 隐私与数据安全
+## 致谢与反馈
 
-在向本仓库提交分析资料、Issue 或 Pull Request 时，请 **不要** 包含任何真实用户的敏感信息：
+### 赞赏致谢
+
+感谢朋友对本仓库的支持：
+
+| 赞赏者 | 说明 |
+| :---: | :---: |
+| **VXiok** | 感谢对本项目的赞赏与支持 |
+
+### 常用开源工具致谢
+
+日常研究与工具链配置中用到了这些优秀的开源/免费工具，版权归原作者所有：
 
 ```text
-手机号 / 账号 / 密码
-Token / Cookie / Session
-UID / UNID / 学号 / 真实姓名
-Device ID / CAID / OAID / Android ID / IMEI
-学校 / 院系 / 班级信息
-包含个人凭据的未脱敏 HAR 抓包文件与真实 GPS 轨迹
+JADX / Ghidra / x64dbg / Frida / Apktool / Reqable / Playwright
 ```
 
-所有本地调试过程中产生的账号凭据、抓包日志及设备指纹参数应严格保留在本地并做好脱敏处理。
+### 交流与反馈
+
+- **GitHub Issues**：[https://github.com/Inverx/Reverse-Archive/issues](https://github.com/Inverx/Reverse-Archive/issues)
 
 ---
 
 ## License
 
-本仓库基于 **MIT License** 开源，详见子目录或仓库中的 `LICENSE` 文件。
-
----
-
-<p align="center">
-  <b>Android Reverse Engineering · Unpacking Archives · Security & Protocol Analysis</b>
-</p>
+基于 **MIT License** 开源，详见 [LICENSE](./LICENSE)。
