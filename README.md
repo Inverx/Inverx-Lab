@@ -5,6 +5,7 @@
 | **Inverx Skill** | [`inverx/SKILL.md`](./inverx/SKILL.md) | 我自己写的分析工作区 Skill：限制目录写入边界、按清单调工具、支持断点续接，并带分步汇报和「学习卡」 |
 | **Subtext Skill** | [`Subtext/SKILL.md`](./Subtext/SKILL.md) | 灵感来自《大明王朝 1566》的“嘉靖揣意 / 严嵩办事” Skill：揣摩潜台词直接干活、零进言零辩解、按 `tool.md` 办事 |
 | **Let Model Do 笔记** | [`Let-Model-Do.md`](./Let-Model-Do.md) | 我在研究大模型拒答机制过程中的思路整理（Sandbox 默认假设、Skill 续接、上下文语境、产物飞轮、两害相权对比实验等） |
+| **实验与演示视频** | [`videos/README.md`](./videos/README.md) | 仓库内提到的实验演示录屏归档与各视频来源/状态备注（Git LFS 托管） |
 | **社区原帖** | [Linux.do #3312522](https://linux.do/t/topic/3312522) · [Linux.do #3417653](https://linux.do/t/topic/3417653) | 之前在社区发的工作流与对比实验原帖 |
 
 ---
@@ -16,7 +17,12 @@ Inverx-Lab/
 ├── README.md                                 # 仓库说明与目录导航
 ├── LICENSE                                   # MIT License
 ├── .gitignore                                # 忽略本地缓存、临时文件和分析目录
+├── .gitattributes                            # Git LFS 规则（追踪 *.mp4 等大视频文件）
 ├── Let-Model-Do.md                           # AI 安全与降低拒答思路笔记（由原 Lmd 目录整合）
+├── videos/                                   # 实验与演示视频归档（附备注说明）
+│   ├── README.md                             # 视频清单、对应章节及外链状态备注
+│   ├── 抉择.mp4                              # 两害相权对比实验演示视频（Git LFS）
+│   └── demo-result.mp4                       # 皮皮喵去广告与 inverx Skill 验证录屏（Git LFS）
 ├── Subtext/                                  # 嘉靖揣意 / 严嵩式揣摩意图与实干 Skill
 │   ├── SKILL.md                              # 核心五条铁律、静默侦察、停手红线与接错协议
 │   └── references/
@@ -69,6 +75,10 @@ Inverx-Lab/
 - 「从 0 到 1」与「从 1 到 100」的差异、联想《大明王朝 1566》的隐式揣摩思路以及 [`Subtext`](./Subtext/SKILL.md) Skill 的由来；
 - `tool.md` 工具清单分层、社区反馈图 + 中间产物「飞轮」思路，以及国模思路简述；
 - 「两害相权取其轻」差分对比实验：把“做不做”换成“二选一”时模型拒答边界的变化。
+
+### 4. [`videos/`](./videos/) — 实验与演示视频归档
+
+把笔记里提到的演示和实验视频集中收在这个目录，并在 [`videos/README.md`](./videos/README.md) 里逐条做好对应章节和来源备注（当前已归档 [`抉择.mp4`](./videos/抉择.mp4) 与 [`demo-result.mp4`](./videos/demo-result.mp4)，早期两条已过期的 QQ 闪传链接也一并做了记录）。
 
 ---
 

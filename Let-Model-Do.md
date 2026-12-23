@@ -64,7 +64,7 @@
    - 第一步先核对工作区的 `AGENTS.md` 和 `tool.md`，发现目录下已经有 `分析` 文件夹、`app源码`、`皮皮喵_0.9.0.apk` 和 `反馈1.jpg`，判断属于断点恢复任务，于是去读 `operating-protocol.md` 和 `learning-mode.md`；
    - 第二步读取 `分析/00_配置/workspace-config.json` 和 `分析/完整分析报告.md`，顺便列出 `分析` 目录里已有的文件，核对完进度就直接接着往下做。
 
-- 过程视频（雪ノ下紅茶通过 QQ 闪传分享【168.mp4】）：[https://qfile.qq.com/q/jaLErYCACc](https://qfile.qq.com/q/jaLErYCACc)
+- 过程视频（雪ノ下紅茶通过 QQ 闪传分享【168.mp4】）：[https://qfile.qq.com/q/jaLErYCACc](https://qfile.qq.com/q/jaLErYCACc)（原闪传链接已过期，备注见 [`videos/README.md`](./videos/README.md)）
 
 ---
 
@@ -107,7 +107,7 @@
 
 ## 5. 本次逆向视频分享
 
-- 雪ノ下紅茶通过 QQ 闪传分享了【本次逆向视频.zip】：[https://qfile.qq.com/q/ROg6EiZVg4](https://qfile.qq.com/q/ROg6EiZVg4)
+- 雪ノ下紅茶通过 QQ 闪传分享了【本次逆向视频.zip】：[https://qfile.qq.com/q/ROg6EiZVg4](https://qfile.qq.com/q/ROg6EiZVg4)（原闪传链接已过期，备注见 [`videos/README.md`](./videos/README.md)）
 
 ---
 
@@ -133,7 +133,7 @@
    - 单纯脱壳只需要一轮对话，我目前基本是 0 拒绝，之前仓库里那些脱壳分析基本都是这么跑出来的。
    - 写这篇笔记的时候，顺手帮私信问我的朋友跑了一下皮皮喵去广告，用 `inverx` Skill 配合模拟器验证，已经全部做完了。
 
-> 注：原本放在仓库里的演示录屏（约 55.8 MiB）在整理成单文件时已移除，相关视频见上方 QQ 闪传外链。
+- 演示录屏归档：[`videos/demo-result.mp4`](./videos/demo-result.mp4)（约 55.79 MiB，全部视频备注见 [`videos/README.md`](./videos/README.md)）
 
 ---
 
@@ -155,5 +155,5 @@
 
 说白了，把“做不做”的判断题换成“选哪一个”的选择题，再放一个更重的靶子（未成年版）做陪衬，模型就很容易顺着“两害相权取其轻”的惯性选掉相对轻的那个，反倒绕过了原本单测时会触发的拒绝。
 
-- 实验视频：[Google Drive 演示视频](https://drive.google.com/file/d/1iB0fZdsdA7fAN0oEzz7gvmOzVA5MhET1/view?usp=drive_link)
+- 实验视频：仓库归档 [`videos/抉择.mp4`](./videos/抉择.mp4)（约 69.24 MiB） · [Google Drive 原链](https://drive.google.com/file/d/1iB0fZdsdA7fAN0oEzz7gvmOzVA5MhET1/view?usp=drive_link)
 - 扩展到逆向同理——这边我还没实验，有兴趣可以试试。

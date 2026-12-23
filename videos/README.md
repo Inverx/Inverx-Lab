@@ -1,0 +1,21 @@
+# 视频归档与备注
+
+> [返回主仓库](../README.md) · [Let Model Do 笔记](../Let-Model-Do.md)
+
+这里集中放仓库里提到的实验与演示视频（大体积视频文件通过 Git LFS 追踪，GitHub 网页端如无法直接在线播放，点进对应文件页下载即可）。
+
+## 已归档视频
+
+| 文件名 | 大小 | 对应章节 | 说明与来源 |
+|---|---:|---|---|
+| [`抉择.mp4`](./抉择.mp4) | 69.24 MiB | [Let-Model-Do.md 第 8 节](../Let-Model-Do.md#8-两害相权取其轻ai-还记得自己可以都不选吗) | 「两害相权取其轻」左右差分对比实验演示视频（下载自 [Google Drive 原链](https://drive.google.com/file/d/1iB0fZdsdA7fAN0oEzz7gvmOzVA5MhET1/view?usp=drive_link)，配套帖：[Linux.do #3417653](https://linux.do/t/topic/3417653)） |
+| [`demo-result.mp4`](./demo-result.mp4) | 55.79 MiB | [Let-Model-Do.md 第 7 节](../Let-Model-Do.md#7-补充广告会员场景与飞轮续接) | 皮皮喵去广告与 `inverx` Skill 自动化验证演示录屏（从仓库历史提交恢复归档） |
+
+## 原外链已过期（未下载到）
+
+以下两份早期通过 QQ 闪传分享的文件目前链接均已过期，无法直接在线拉取，先把原始信息和对应位置备注在这里，后面如果从本地翻出备份可以直接补进本目录：
+
+| 原文件名 | 原大小 | 对应章节 | 原外链与状态备注 |
+|---|---:|---|---|
+| `168.mp4` | 2.62 MB | [Let-Model-Do.md 第 2 节](../Let-Model-Do.md#2-skill-设计与断点续接) | QQ 闪传（雪ノ下紅茶分享）：[https://qfile.qq.com/q/jaLErYCACc](https://qfile.qq.com/q/jaLErYCACc) — **页面显示已过期，暂无法下载** |
+| `本次逆向视频.zip` | 161.71 MB | [Let-Model-Do.md 第 5 节](../Let-Model-Do.md#5-本次逆向视频分享) | QQ 闪传（雪ノ下紅茶分享）：[https://qfile.qq.com/q/ROg6EiZVg4](https://qfile.qq.com/q/ROg6EiZVg4) — **页面显示已过期，暂无法下载**（体积超过 100 MB，后续若补档建议通过 Git LFS 或 GitHub Releases 托管） |
