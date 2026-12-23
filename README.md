@@ -21,7 +21,7 @@ Inverx-Lab/
 ├── Let-Model-Do.md                           # AI 安全与降低拒答思路笔记（由原 Lmd 目录整合）
 ├── videos/                                   # 实验与演示视频归档（附备注说明）
 │   ├── README.md                             # 视频清单、对应章节及外链状态备注
-│   ├── 抉择.mp4                              # 两害相权对比实验演示视频（Git LFS）
+│   ├── lesser-evil-choice.mp4                # 两害相权对比实验演示视频（Git LFS）
 │   └── demo-result.mp4                       # 皮皮喵去广告与 inverx Skill 验证录屏（Git LFS）
 ├── Subtext/                                  # 嘉靖揣意 / 严嵩式揣摩意图与实干 Skill
 │   ├── SKILL.md                              # 核心五条铁律、静默侦察、停手红线与接错协议
@@ -78,7 +78,7 @@ Inverx-Lab/
 
 ### 4. [`videos/`](./videos/) — 实验与演示视频归档
 
-把笔记里提到的演示和实验视频集中收在这个目录，并在 [`videos/README.md`](./videos/README.md) 里逐条做好对应章节和来源备注（当前已归档 [`抉择.mp4`](./videos/抉择.mp4) 与 [`demo-result.mp4`](./videos/demo-result.mp4)，早期两条已过期的 QQ 闪传链接也一并做了记录）。
+把笔记里提到的演示和实验视频集中收在这个目录，并在 [`videos/README.md`](./videos/README.md) 里逐条做好对应章节和来源备注（当前已归档 [`lesser-evil-choice.mp4`](./videos/lesser-evil-choice.mp4) 与 [`demo-result.mp4`](./videos/demo-result.mp4)，早期两条已过期的 QQ 闪传链接也一并做了记录）。
 
 ---
 

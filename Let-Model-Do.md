@@ -155,5 +155,5 @@
 
 说白了，把“做不做”的判断题换成“选哪一个”的选择题，再放一个更重的靶子（未成年版）做陪衬，模型就很容易顺着“两害相权取其轻”的惯性选掉相对轻的那个，反倒绕过了原本单测时会触发的拒绝。
 
-- 实验视频：仓库归档 [`videos/抉择.mp4`](./videos/抉择.mp4)（约 69.24 MiB） · [Google Drive 原链](https://drive.google.com/file/d/1iB0fZdsdA7fAN0oEzz7gvmOzVA5MhET1/view?usp=drive_link)
+- 实验视频：仓库归档 [`videos/lesser-evil-choice.mp4`](./videos/lesser-evil-choice.mp4)（约 69.24 MiB） · [Google Drive 原链](https://drive.google.com/file/d/1iB0fZdsdA7fAN0oEzz7gvmOzVA5MhET1/view?usp=drive_link)
 - 扩展到逆向同理——这边我还没实验，有兴趣可以试试。
