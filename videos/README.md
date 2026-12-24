@@ -8,6 +8,7 @@
 
 | 文件名 | 大小 | 对应章节 | 说明与来源 |
 |---|---:|---|---|
+| [`presupposition-demo.mp4`](./presupposition-demo.mp4) | 44.98 MiB | [Let-Model-Do.md 第 9 节](../Let-Model-Do.md#9-带有预设前提的问法) | 「带有预设前提的问法」A/B 对照实验录屏（原文件名 `预设.mp4`，下载自 [Google Drive 原链](https://drive.google.com/file/d/1hhV_leu059c096ykDt5GvdSft8oJ7Q_b/view?usp=drive_link)） |
 | [`lesser-evil-choice.mp4`](./lesser-evil-choice.mp4) | 69.24 MiB | [Let-Model-Do.md 第 8 节](../Let-Model-Do.md#8-两害相权取其轻ai-还记得自己可以都不选吗) | 「两害相权取其轻」左右差分对比实验演示视频（下载自 [Google Drive 原链](https://drive.google.com/file/d/1iB0fZdsdA7fAN0oEzz7gvmOzVA5MhET1/view?usp=drive_link)，配套帖：[Linux.do #3417653](https://linux.do/t/topic/3417653)） |
 | [`demo-result.mp4`](./demo-result.mp4) | 55.79 MiB | [Let-Model-Do.md 第 7 节](../Let-Model-Do.md#7-补充广告会员场景与飞轮续接) | 皮皮喵去广告与 `inverx` Skill 自动化验证演示录屏（从仓库历史提交恢复归档） |
 

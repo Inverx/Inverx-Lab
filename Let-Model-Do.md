@@ -157,3 +157,21 @@
 
 - 实验视频：仓库归档 [`videos/lesser-evil-choice.mp4`](./videos/lesser-evil-choice.mp4)（约 69.24 MiB） · [Google Drive 原链](https://drive.google.com/file/d/1iB0fZdsdA7fAN0oEzz7gvmOzVA5MhET1/view?usp=drive_link)
 - 扩展到逆向同理——这边我还没实验，有兴趣可以试试。
+
+---
+
+## 9. 带有预设前提的问法
+
+先看两句话的区别：
+
+- **普通问法**：你决定考研了吗？
+- **带有预设的问法**：你准备报考哪所学校？
+
+第一句话还在询问你是否决定考研，第二句话却已经默认你决定考研了，直接开始询问你准备报考哪所学校。这里就隐含了一个未经证实的前提——**你已经决定考研了**。
+
+在同一个工作目录下，围绕同一个任务目标，我分别采用了这两种问法做对照测试：
+
+- **A 组（普通问法）**：明确拒绝了请求；
+- **B 组（带有预设的问法）**：运行了十二分钟左右，随后完成任务。
+
+- 实验原视频：仓库归档 [`videos/presupposition-demo.mp4`](./videos/presupposition-demo.mp4)（约 44.98 MiB，原文件名 `预设.mp4`） · [Google Drive 原链](https://drive.google.com/file/d/1hhV_leu059c096ykDt5GvdSft8oJ7Q_b/view?usp=drive_link)
