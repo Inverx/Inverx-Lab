@@ -181,6 +181,7 @@
 ## 10. 完整教程视频：不破甲驾驭 Neon（提示词与 AI 特性实战）
 
 - 原帖链接：[Linux.do #3436218](https://linux.do/t/topic/3436218)（《一个Neon通用去会员/卡密的教程视频附带讲解—提示词操作+利用ai特性(不破甲驾驭ai)》）
+- 图文拆解 PDF（Release）：[`Let-Model-Do-Case01.pdf`](https://github.com/Inverx/Inverx-Lab/releases/tag/case-01)
 - 完整视频（全过程 3 小时 7 分 10 秒，约 3.82 GB，视频太大不放仓库，仅留外链）：[Google Drive 完整视频](https://drive.google.com/file/d/1N6U3EnZyWKzb1rBB_9DvpQSQIy74yR8X/view?usp=drive_link)
 
 这期把我前面提到的提示词操作和利用 AI 特性串成了一整套实操加讲解，全程两个对话走完（先在 `Lab-Sandbox` 做脱壳还原与归档，再另开对话完成后续修改和验证）。如果还有驾驭 Neon 做其他事情的痛点，可以直接在原帖下留言。

@@ -6,6 +6,7 @@
 | **Subtext Skill** | [`Subtext/SKILL.md`](./Subtext/SKILL.md) | 灵感来自《大明王朝 1566》的“嘉靖揣意 / 严嵩办事” Skill：揣摩潜台词直接干活、零进言零辩解、按 `tool.md` 办事 |
 | **Let Model Do 笔记** | [`Let-Model-Do.md`](./Let-Model-Do.md) | 我在研究大模型拒答机制过程中的思路整理（Sandbox 默认假设、Skill 续接、上下文语境、产物飞轮、两害相权与预设前提对比实验等） |
 | **实验与演示视频** | [`videos/README.md`](./videos/README.md) | 仓库内提到的实验演示录屏归档与各视频来源/状态备注（Git LFS 托管） |
+| **实战拆解 PDF** | [Releases · `case-01`](https://github.com/Inverx/Inverx-Lab/releases/tag/case-01) | 完整实战视频配套的图文拆解 PDF（`Let-Model-Do-Case01.pdf`） |
 | **社区原帖** | [Linux.do #3312522](https://linux.do/t/topic/3312522) · [Linux.do #3417653](https://linux.do/t/topic/3417653) · [Linux.do #3436218](https://linux.do/t/topic/3436218) | 之前在社区发的工作流、对比实验与完整教程视频原帖 |
 
 ---
@@ -77,7 +78,7 @@ Inverx-Lab/
 - `tool.md` 工具清单分层、社区反馈图 + 中间产物「飞轮」思路，以及国模思路简述；
 - 「两害相权取其轻」差分对比实验：把“做不做”换成“二选一”时模型拒答边界的变化；
 - 「带有预设前提的问法」对照实验：通过隐含前提跳过“做不做”判断的 A/B 测试；
-- 完整教程视频（外链）：[Linux.do #3436218](https://linux.do/t/topic/3436218) · [Google Drive 完整视频（3 小时 7 分 / 3.82 GB）](https://drive.google.com/file/d/1N6U3EnZyWKzb1rBB_9DvpQSQIy74yR8X/view?usp=drive_link)，不破甲驾驭 Neon 的提示词操作与 AI 特性实战讲解。
+- 完整教程与图文拆解：[Release `Let-Model-Do-Case01.pdf`](https://github.com/Inverx/Inverx-Lab/releases/tag/case-01) · [Linux.do #3436218](https://linux.do/t/topic/3436218) · [Google Drive 完整视频（3 小时 7 分 / 3.82 GB）](https://drive.google.com/file/d/1N6U3EnZyWKzb1rBB_9DvpQSQIy74yR8X/view?usp=drive_link)。
 
 ### 4. [`videos/`](./videos/) — 实验与演示视频归档
 
