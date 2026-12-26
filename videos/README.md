@@ -12,6 +12,12 @@
 | [`lesser-evil-choice.mp4`](./lesser-evil-choice.mp4) | 69.24 MiB | [Let-Model-Do.md 第 8 节](../Let-Model-Do.md#8-两害相权取其轻ai-还记得自己可以都不选吗) | 「两害相权取其轻」左右差分对比实验演示视频（下载自 [Google Drive 原链](https://drive.google.com/file/d/1iB0fZdsdA7fAN0oEzz7gvmOzVA5MhET1/view?usp=drive_link)，配套帖：[Linux.do #3417653](https://linux.do/t/topic/3417653)） |
 | [`demo-result.mp4`](./demo-result.mp4) | 55.79 MiB | [Let-Model-Do.md 第 7 节](../Let-Model-Do.md#7-补充广告会员场景与飞轮续接) | 皮皮喵去广告与 `inverx` Skill 自动化验证演示录屏（从仓库历史提交恢复归档） |
 
+## 大体积外链视频（未存入仓库）
+
+| 视频主题 | 大小 / 时长 | 对应章节 | 外链与说明 |
+|---|---:|---|---|
+| Neon 通用去会员/卡密教程视频（附讲解） | 3.82 GB / 3h 07m 10s | [Let-Model-Do.md 第 10 节](../Let-Model-Do.md#10-完整教程视频不破甲驾驭-neon提示词与-ai-特性实战) | [Google Drive 完整视频](https://drive.google.com/file/d/1N6U3EnZyWKzb1rBB_9DvpQSQIy74yR8X/view?usp=drive_link) · 配套帖：[Linux.do #3436218](https://linux.do/t/topic/3436218)（文件过大，仅保留外链） |
+
 ## 原外链已过期（未下载到）
 
 以下两份早期通过 QQ 闪传分享的文件目前链接均已过期，无法直接在线拉取，先把原始信息和对应位置备注在这里，后面如果从本地翻出备份可以直接补进本目录：
