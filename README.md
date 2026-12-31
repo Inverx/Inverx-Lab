@@ -4,6 +4,7 @@
 |---|---|---|
 | **Inverx Skill** | [`inverx/SKILL.md`](./inverx/SKILL.md) | 我自己写的分析工作区 Skill：限制目录写入边界、按清单调工具、支持断点续接，并带分步汇报和「学习卡」 |
 | **Subtext Skill** | [`Subtext/SKILL.md`](./Subtext/SKILL.md) | 灵感来自《大明王朝 1566》的“嘉靖揣意 / 严嵩办事” Skill：揣摩潜台词直接干活、零进言零辩解、按 `tool.md` 办事 |
+| **逆向复刻傻瓜式教程** | [`tutorials/reverse-to-clean-source.md`](./tutorials/reverse-to-clean-source.md) | 从二进制到能继续开发的源码：建逆向沙盒 → AI 侦察还原 → 净化源码交接 → 换更强的 AI 接着开发（含可复制提示词与检查清单） |
 | **Let Model Do 笔记** | [`Let-Model-Do.md`](./Let-Model-Do.md) | 我在研究大模型拒答机制过程中的思路整理（Sandbox 默认假设、Skill 续接、上下文语境、产物飞轮、两害相权与预设前提对比实验等） |
 | **实验与演示视频** | [`videos/README.md`](./videos/README.md) | 仓库内提到的实验演示录屏归档与各视频来源/状态备注（Git LFS 托管） |
 | **实战拆解 PDF** | [Releases · `case-01`](https://github.com/Inverx/Inverx-Lab/releases/tag/case-01) | 完整实战视频配套的图文拆解 PDF（`Let-Model-Do-Case01.pdf`） |
@@ -30,6 +31,8 @@ Inverx-Lab/
 │   └── references/
 │       ├── subtext-playbook.md               # 四层潜台词拆解与常见含蓄指令直干对照表
 │       └── persona-boundaries.md             # 角色尺度、零进言/零辩解对照与上奏范例
+├── tutorials/                                # 分步傻瓜式教程
+│   └── reverse-to-clean-source.md            # 二进制 → 逆向沙盒 → 净化源码 → 换 AI 继续开发
 └── inverx/                                   # 我的分析工作区 Skill
     ├── SKILL.md                              # Skill 主规则与步骤输出格式
     ├── AGENTS.md                             # 工作区环境入口说明
